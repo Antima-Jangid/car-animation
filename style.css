@@ -1,0 +1,88 @@
+body {
+  margin: 0;
+  background: #45c173;
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* TEXT */
+.title {
+  font-size: 80px;
+  letter-spacing: 20px;
+  text-align: center;
+  z-index: 1;
+}
+
+.word {
+  display: inline-block;
+}
+
+.hidden {
+  opacity: 0;
+}
+
+/* CAR (OVERLAY) */
+
+
+/* STATS */
+.stats {
+  position: absolute;
+  bottom: 30px;
+  display: flex;
+  gap: 20px;
+  opacity: 0;
+}
+
+.card {
+  padding: 15px 20px;
+  border-radius: 10px;
+  font-size: 25px;
+}
+.word {
+  margin: 0 10px;
+}
+
+.title {
+  position: relative;
+  font-size: 80px;
+  letter-spacing: 20px;
+}
+
+/* hidden text */
+.text {
+  color: rgba(0,0,0,0.2);
+}
+
+/* reveal layer */
+.overlay {
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: black;
+  width: 0%;   /* start hidden */
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+/* car */
+.car {
+  position: absolute;
+  left: 0;
+  top: 60%;
+  width: 300px;
+  transform: translateY(-50%);
+  z-index: 2;
+}
+.green { background: #d4f04a; }
+.dark { background: #333; color: white; }
+.blue { background: #5fa8d3; }
+.orange { background: #ff6f20; }
